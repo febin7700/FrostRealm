@@ -1,0 +1,25 @@
+/* ======================================
+   HKI PARIS – 3 LINE HOVER TYPOGRAPHY
+====================================== */
+
+.hki-three-line {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  color: #111;
+}
+
+/* each line */
+.hki-line {
+  white-space: nowrap;           /* keeps line clean */
+  font-size: clamp(26px, 3vw, 44px);
+  line-height: 1.5;
+}
+
+/* each word */
+.hki-word {
+  display: inline-block;
+  cursor: default;
+  will-change: opacity;
+}

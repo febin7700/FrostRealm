@@ -1,0 +1,27 @@
+/* src/styles/global.css */
+/* Minimal Reset */
+body, h1, h2, h3, p, ul, ol, li {
+    margin: 0;
+    padding: 0;
+}
+
+/* Global Variables (Fallback if not using SCSS) */
+:root {
+    --primary-color: #007bff;
+    --primary-color-dark: #0056b3;
+    --text-color-light: #f0f0f0;
+    --text-color-dark: #333;
+    --background-color: #000000;
+    --section-bg: #ffffff;
+}
+
+/* Base Typography */
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}

@@ -1,0 +1,246 @@
+/* ==================================================
+   OVERLAY (BLUR BACKDROP)
+================================================== */
+.profile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 300;
+}
+
+/* ==================================================
+   DRAWER BASE
+================================================== */
+.profile-drawer {
+  width: 380px;
+  height: 100%;
+  position: relative;
+  border-radius: 28px 0 0 28px;
+  overflow: hidden;
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ==================================================
+   BACKGROUND IMAGE (60% OPACITY)
+================================================== */
+.drawer-bg {
+  position: absolute;
+  inset: 0;
+  background: url("/login-left.jpg") center / cover no-repeat;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+/* FROSTED OVERLAY */
+.drawer-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(0, 0, 0, 0.6)
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* ==================================================
+   SILVER STROKE BORDER
+================================================== */
+.profile-drawer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 28px 0 0 28px;
+  padding: 1.5px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.95),
+    rgba(200, 200, 200, 0.4),
+    rgba(255, 255, 255, 0.85)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* ==================================================
+   CONTENT LAYER
+================================================== */
+.drawer-content {
+  position: relative;
+  z-index: 2;
+  padding: 24px;
+  color: #ffffff;
+}
+
+/* ==================================================
+   HEADER
+================================================== */
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.edit-btn {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: transparent;
+  padding: 6px 18px;
+  border-radius: 20px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ==================================================
+   AVATAR
+================================================== */
+.profile-avatar-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.avatar-upload {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.65);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.avatar-upload:hover {
+  transform: scale(1.03);
+}
+
+.avatar-upload.disabled {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* EDIT ICON */
+.edit-icon {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: #ffffff;
+  color: #000000;
+  border-radius: 50%;
+  padding: 4px 6px;
+  font-size: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ==================================================
+   NAME
+================================================== */
+.profile-name-title {
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* ==================================================
+   FORM
+================================================== */
+.profile-drawer label {
+  font-size: 0.8rem;
+  margin-top: 10px;
+  display: block;
+  opacity: 0.85;
+}
+
+.profile-drawer input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: none;
+  margin-top: 4px;
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-size: 14px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: 0.2s ease;
+}
+
+.profile-drawer input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.profile-drawer input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.profile-drawer input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+/* AVATAR GRID */
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.avatar-option {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  opacity: 0.7;
+}
+
+.avatar-option:hover {
+  opacity: 1;
+}
+
+.avatar-option.active {
+  border-color: white;
+  opacity: 1;
+}

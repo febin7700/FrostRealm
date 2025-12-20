@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:wght@400;700&display=swap');
+
+:root {
+  --accent: #0bb4d4;
+  --white-90: rgba(255, 255, 255, 0.94);
+}
+
+/* ----------- MAIN PAGE ----------- */
+.home-page {
+  position: relative;
+  overflow-x: hidden;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* ----------- THREE.JS LAYER ----------- */
+.three-scene-container {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.three-scene-container canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* ----------- TOP BAR ----------- */
+.top-bar {
+  position: absolute;
+  top: 33px;
+  left: 150px;
+  z-index: 10;
+  color: white;
+  display: flex;
+  gap: 30px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.logo-img {
+  height: 80px;
+}
+
+.agency-text {
+  font-size: 12px;
+  line-height: 1.2;
+
+}
+
+/* ---------- NAV RIGHT ----------- */
+.nav-right {
+  position: absolute;
+  right: 40px;
+  top: 35px;
+  display: flex;
+  gap: 35px;
+  font-weight: 600;
+  z-index: 10;
+}
+
+.nav-right a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ---------- SOCIAL SIDE ----------- */
+.social-side {
+  position: absolute;
+  top: 50%;
+  left: 25px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 10;
+}
+
+.social-side a {
+  color: white;
+}
+
+.lang {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+/* ---------- HERO SECTION ----------- */
+.hero-section {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* ----------- VIDEO TRANSITION ----------- */
+.hero-bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 1.8s ease-in-out;
+}
+
+.first-video {
+  opacity: 1;
+  z-index: 3;
+}
+
+.second-video {
+  opacity: 0;
+  z-index: 2;
+}
+
+/* Video Overlay */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.video-overlay-image {
+  max-width: 300px;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+/* ---------- TEXT ----------- */
+.hero-content-center {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+}
+
+.hero-title .line-1 {
+  font-size: clamp(36px, 7vw, 85px);
+  font-weight: 900;
+}
+
+.hero-title .line-2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(45px, 10vw, 110px);
+}
+
+.accent {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ---------- CTA BUTTONS ----------- */
+.expertise-links-bar {
+  position: absolute;
+  bottom: 7%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  z-index: 10;
+}
+
+.expertise-link {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: rgba(0,0,0,0.45);
+  padding: 12px 22px;
+  border-radius: 40px;
+  backdrop-filter: blur(5px);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.expertise-link:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- WORK SECTION ----------- */
+.work-section {
+  padding: 100px 50px;
+  background: white;
+  color: #111;
+  z-index: 20;
+  position: relative;
+  left: 141px;
+}
+
+
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom:2rem;
+  font-weight: 500;
+  
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  min-height: 150px;
+  border-radius: 12px;
+  background: white;
+  padding: 20px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+/* ---------- SECTION ILLUSTRATION TEXT (replaces image) ----------- */
+.section-illustration-pretitle {
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  font-size: 12px;
+  color: #6b6f76;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.section-illustration-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(22px, 3.6vw, 40px);
+  font-weight: 700;
+  color: #111;
+  display: inline-block;
+  position: relative;
+}
+
+.section-illustration-title::after {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 72px;
+  background: var(--accent);
+  margin: 10px auto 0;
+  border-radius: 2px;
+  opacity: 0.95;
+}
+
+/* Core Layout */
+.home-page {
+  background: #000; /* Dark background to ensure text contrast */
+  overflow-x: hidden;
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Video Layer */
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Below the text */
+  pointer-events: none; /* Allows text to be 'seen' by the browser */
+}
+
+.hero-bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+}
+
+/* Text Layer */
+.hero-content-center {
+  position: relative;
+  z-index: 10 !important; /* Forces text to stay in front */
+  text-align: center;
+}
+
+.hero-title-negative {
+  font-size: clamp(4rem, 15vw, 12rem);
+  font-weight: 900;
+  line-height: 0.8;
+  color: white; /* Base color */
+  mix-blend-mode: difference; /* This creates the "negative" look */
+  text-transform: uppercase;
+  margin: 0;
+  
+}
+
+.hero-subtitle-negative {
+  font-size: 1rem;
+  letter-spacing: 0.8em;
+  color: white;
+  mix-blend-mode: difference;
+  margin-top: 20px;
+}
+
+/* Hidden by default until handleVideoEnd fires */
+.second-video {
+  opacity: 0;
+  transition: opacity 1s ease;
+}

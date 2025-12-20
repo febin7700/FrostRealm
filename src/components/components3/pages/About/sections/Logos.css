@@ -1,0 +1,15 @@
+.logos {
+  padding: 150px 0;
+  overflow: hidden;
+}
+
+.logo-row {
+  display: flex;
+  gap: 80px;
+  padding-left: 10%;
+}
+
+.logo {
+  font-size: 2rem;
+  white-space: nowrap;
+}

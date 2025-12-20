@@ -1,0 +1,60 @@
+/* Remove unused styles and optimize for performance */
+
+/* Add base styles for better performance */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* Enable smooth scrolling only when preferred */
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Optimize animations with hardware acceleration */
+.animated {
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* Ensure images are optimized */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Gallery card animations */
+.gallery-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.gallery-card-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animal card animations */
+.animal-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.animal-card-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

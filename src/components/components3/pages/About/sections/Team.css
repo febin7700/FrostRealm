@@ -1,0 +1,14 @@
+.team {
+  padding: 200px 8%;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.team-grid img {
+  width: 100%;
+  transform: rotate(var(--r));
+}

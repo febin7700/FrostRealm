@@ -1,0 +1,46 @@
+.kw-preloader{
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#000;
+  color:#fff;
+}
+.kw-preloader.kw--fade{
+  opacity:0;
+  transition:opacity .45s ease;
+  pointer-events:none;
+}
+.kw-inner{ text-align:center }
+.kw-kinetic{
+  font-size:4rem;
+  letter-spacing:0.6em;
+  font-weight:800;
+  margin:0 0 0.6rem 0;
+  transform-origin:center;
+  animation:kw-kin 1s ease forwards;
+}
+@keyframes kw-kin{
+  0%{opacity:0; transform:translateY(20px); letter-spacing:0.1em}
+  60%{opacity:1; transform:translateY(0); letter-spacing:0.6em}
+  100%{opacity:1}
+}
+.kw-underline{
+  width:70%;
+  height:2px;
+  margin:0 auto 1rem auto;
+  background:rgba(255,255,255,0.25);
+  transform-origin:left center;
+  animation:kw-underline 0.9s ease forwards;
+}
+@keyframes kw-underline{
+  0%{width:0}
+  100%{width:70%}
+}
+.kw-percent{
+  font-family:monospace;
+  opacity:0.8;
+  font-size:1.05rem;
+}

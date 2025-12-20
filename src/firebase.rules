@@ -1,0 +1,22 @@
+// Firestore security rules for user data
+// Place this in your Firebase project's Firestore rules
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Users collection
+    match /users/{userId} {
+      // Allow users to read their own data
+      allow read: if request.auth != null && request.auth.uid == userId;
+      
+      // Allow users to create their own document
+      allow create: if request.auth != null && request.auth.uid == userId;
+      
+      // Allow users to update their own document
+      allow update: if request.auth != null && request.auth.uid == userId;
+      
+      // Users can only query their own data
+      allow list: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}

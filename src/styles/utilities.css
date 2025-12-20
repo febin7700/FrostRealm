@@ -1,0 +1,26 @@
+/* src/styles/utilities.css */
+
+/* Visually hide an element */
+.u-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Utility class to hide element on mobile */
+@media (max-width: 767px) {
+    .u-hidden-mobile {
+        display: none !important;
+    }
+}
+
+/* Utility class for centering content */
+.u-center-text {
+    text-align: center;
+}

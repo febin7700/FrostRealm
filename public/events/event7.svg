@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g7" x1="0" y1="1" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g7)"/>
+  <g fill="white" fill-opacity="0.2">
+    <rect x="160" y="460" width="320" height="220" rx="20"/>
+    <rect x="780" y="180" width="260" height="220" rx="20"/>
+  </g>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="48" font-family="Inter, ui-sans-serif, system-ui" fill="white" fill-opacity="0.9">Event 7 Placeholder</text>
+</svg>

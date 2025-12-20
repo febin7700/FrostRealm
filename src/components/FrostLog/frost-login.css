@@ -1,0 +1,259 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --tech: "Orbitron", sans-serif;
+  --body: "Poppins", sans-serif;
+}
+
+/* MAIN WRAPPER */
+.frost-wrapper {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  padding: 25px;
+}
+
+/* LEFT IMAGE */
+.frost-left {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  min-height: 500px;
+  width: 100%;
+  height: 100%;
+}
+
+.frost-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.frost-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #14061f 40%, transparent);
+}
+
+.frost-tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-family: var(--tech);
+  color: #ffffff80;
+  border: 1px solid #ffffff40;
+  padding: 4px 12px;
+  font-size: 11px;
+  border-radius: 20px;
+}
+
+/* Animation Controls */
+
+/* RIGHT SIDE */
+.frost-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARD */
+.frost-card {
+  padding: 30px;
+  background: #150524;
+  border-radius: 22px;
+  position: relative;
+  box-shadow: 0 0 20px #7834ff20;
+}
+
+/* TABS */
+.frost-tabs {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.frost-tabs button {
+  font-family: var(--tech);
+  padding: 10px 28px;
+  border-radius: 30px;
+  border: none;
+  background: transparent;
+  color: #777;
+  transition: 0.3s;
+}
+
+.frost-tabs button.active {
+  background: linear-gradient(90deg, #5f14e9, #7938ff);
+  color: #fff;
+  box-shadow: 0 0 10px #7938ff80;
+}
+
+/* ERROR */
+.frost-error {
+  background: #ff000020;
+  color: #ffb5b5;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ff000040;
+  margin-bottom: 10px;
+  font-family: var(--body);
+}
+
+/* FORM */
+.frost-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.frost-field label {
+  font-family: var(--tech);
+  color: #bbb;
+  margin-bottom: 6px;
+}
+
+.frost-input-wrap {
+  position: relative;
+}
+
+.frost-input-wrap input {
+  width: 100%;
+  padding: 12px;
+  padding-right: 35px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  color: white;
+  font-family: var(--body);
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.frost-input-wrap input:focus {
+  border-bottom: 1px solid #9b5cff;
+}
+
+.frost-input-wrap svg {
+  position: absolute;
+  right: 5px;
+  bottom: 10px;
+  color: #777;
+}
+
+/* BUTTON */
+.frost-btn {
+  margin-top: 10px;
+  padding: 12px;
+  font-family: var(--tech);
+  font-size: 17px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #5f14e9, #7938ff);
+  color: white;
+  transition: 0.3s;
+}
+
+.frost-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 15px #7938ff80;
+}
+
+/* OR LINE */
+.frost-or {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #777;
+  margin: 20px 0;
+}
+
+.frost-or span {
+  height: 1px;
+  background: #555;
+  width: 80px;
+}
+
+/* GOOGLE */
+.frost-google {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  background: #ffffff15;
+  border: 1px solid #ffffff30;
+  padding: 12px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: var(--body);
+  color: white;
+  transition: 0.3s;
+}
+
+.frost-google:hover {
+  background: #ffffff25;
+}
+
+.frost-g-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: white;
+  color: #5f14e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--tech);
+}
+
+/* BOTTOM BANNER */
+.frost-banner {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.frost-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+  transition: 0.4s;
+}
+
+.frost-banner:hover img {
+  opacity: 1;
+}
+
+.frost-title {
+  position: absolute;
+  inset: 0;
+  font-size: 34px;
+  font-family: var(--tech);
+  font-weight: 700;
+  color: transparent;
+  background: linear-gradient(to bottom, #f8ecd4, #a38655);
+  -webkit-background-clip: text;
+  text-align: center;
+  margin-top: 40px;
+  letter-spacing: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .frost-wrapper {
+    grid-template-columns: 1fr;
+  }
+}

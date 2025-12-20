@@ -1,0 +1,274 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap");
+
+:root {
+  --tech: "Orbitron", sans-serif;
+  --body: "Poppins", sans-serif;
+  --purple1: #2d0347;
+  --purple2: #480a7a;
+}
+
+/* Overlay */
+.frost-profile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  /* Add hardware acceleration for smoother animations */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* Card - decreased size by 30px (from 420px to 390px) */
+.frost-profile-card {
+  width: 390px; /* Reduced from 420px to 390px */
+  background: linear-gradient(to bottom, #4c0d75, #17001f);
+  border-radius: 30px;
+  padding: 28px;
+  position: relative;
+  box-shadow: 0px 0px 25px rgba(113, 32, 255, 0.3);
+  color: white;
+  /* Add hardware acceleration */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* CLOSE button */
+.frost-close-btn {
+  position: absolute;
+  left: 25px;
+  top: 20px;
+  font-family: var(--tech);
+  background: transparent;
+  border: none;
+  color: #d0c8df;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  /* Add transition for better UX */
+  transition: color 0.2s ease;
+}
+
+.frost-close-btn:hover {
+  color: #ffffff;
+}
+
+/* Logo */
+.frost-logo {
+  position: absolute;
+  right: 25px;
+  top: 20px;
+  width: 80px;
+  opacity: 0.9;
+  /* Add hardware acceleration */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* Avatar */
+.frost-avatar-wrap {
+  width: 140px;
+  height: 140px;
+  margin: 40px auto 10px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #00eaff, #6d23ff);
+  /* Add hardware acceleration */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+.frost-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  /* Add hardware acceleration */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* Name */
+.frost-name {
+  text-align: center;
+  font-family: var(--tech);
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin-top: 15px;
+}
+
+/* Section Titles */
+.frost-section-title {
+  font-family: var(--tech);
+  margin-top: 25px;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  opacity: 0.9;
+  border-top: 1px solid #ffffff20;
+  padding-top: 12px;
+}
+
+/* Detail rows */
+.frost-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+  font-family: var(--body);
+  padding: 0 10px;
+}
+
+.frost-icon {
+  opacity: 0.8;
+  /* Add transition for better UX */
+  transition: opacity 0.2s ease;
+}
+
+.frost-icon:hover {
+  opacity: 1;
+}
+
+/* Phone input + edit button */
+.frost-input-row {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 25px;
+  padding: 10px 14px;
+}
+
+.frost-input-row input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--body);
+  color: #dcdcdc;
+  /* Add transition for better UX */
+  transition: background 0.2s ease;
+}
+
+.frost-input-row input:focus {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.frost-edit-icon {
+  opacity: 0.8;
+  /* Add transition for better UX */
+  transition: opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.frost-edit-icon:hover {
+  opacity: 1;
+}
+
+/* Booking pill */
+.frost-booking-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid #5c0fff;
+  border-radius: 30px;
+  padding: 10px 18px;
+  margin: 15px 0;
+  font-family: var(--body);
+  /* Add hardware acceleration */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* Booking header with icon */
+.frost-booking-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.frost-booking-title {
+  font-size: 14px;
+  margin: 0;
+}
+
+.frost-status {
+  padding: 4px 14px;
+  border-radius: 20px;
+  border: 2px solid #0eff64;
+  color: #0eff64;
+  font-family: var(--tech);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.frost-status.confirmed {
+  border-color: #0eff64;
+  color: #0eff64;
+}
+
+.frost-status.pending {
+  border-color: #ffcc00;
+  color: #ffcc00;
+}
+
+.frost-status.cancelled {
+  border-color: #ff4d4d;
+  color: #ff4d4d;
+}
+
+/* No bookings message */
+.frost-no-bookings {
+  text-align: center;
+  font-family: var(--body);
+  color: #ffffff80;
+  margin: 20px 0;
+}
+
+/* View more button */
+.frost-view-btn {
+  display: block;
+  margin: 25px auto 0;
+  padding: 10px 28px;
+  border-radius: 30px;
+  border: 1px solid #ffffff40;
+  background: transparent;
+  font-family: var(--tech);
+  color: white;
+  letter-spacing: 1px;
+  cursor: pointer;
+  /* Add transition for better UX */
+  transition: all 0.2s ease;
+}
+
+.frost-view-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Logout button */
+.frost-logout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 25px auto 0;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #ff4d4d;
+  background: rgba(255, 77, 77, 0.1);
+  font-family: var(--tech);
+  color: #ff4d4d;
+  letter-spacing: 1px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s ease; /* Reduced from 0.3s to 0.2s */
+}
+
+.frost-logout-btn:hover {
+  background: rgba(255, 77, 77, 0.2);
+  transform: translateY(-2px);
+}
